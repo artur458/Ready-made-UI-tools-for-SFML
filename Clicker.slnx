@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Clicker/Clicker.vcxproj" Id="a6320062-ff45-4eb4-8457-9f9d0fe66268" />
+</Solution>

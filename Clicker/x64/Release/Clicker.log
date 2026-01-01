@@ -1,0 +1,18 @@
+﻿  SFML.cpp
+C:\Users\User\source\repos\Clicker\Clicker\SFML.cpp(8,7): warning C4326: возвращаемый тип "main" должен быть "int", а не "short"
+C:\Users\User\source\repos\Clicker\Clicker\SFML.cpp(14,31): warning C4834: удаление возвращаемого значения функции с атрибутом [[nodiscard]]
+C:\Users\User\source\repos\Clicker\Clicker\SFML.cpp(28,45): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+C:\Users\User\source\repos\Clicker\Clicker\SFML.cpp(28,45): warning C4244:         with
+C:\Users\User\source\repos\Clicker\Clicker\SFML.cpp(28,45): warning C4244:         [
+C:\Users\User\source\repos\Clicker\Clicker\SFML.cpp(28,45): warning C4244:             T=unsigned int
+C:\Users\User\source\repos\Clicker\Clicker\SFML.cpp(28,45): warning C4244:         ]
+C:\Users\User\source\repos\Clicker\Clicker\SFML.cpp(28,45): warning C4244:         and
+C:\Users\User\source\repos\Clicker\Clicker\SFML.cpp(28,45): warning C4244:         [
+C:\Users\User\source\repos\Clicker\Clicker\SFML.cpp(28,45): warning C4244:             T=float
+C:\Users\User\source\repos\Clicker\Clicker\SFML.cpp(28,45): warning C4244:         ]
+  Создание кода
+  1 of 210 functions ( 0.5%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  Clicker.vcxproj -> C:\Users\User\source\repos\Clicker\x64\Release\Clicker.exe
