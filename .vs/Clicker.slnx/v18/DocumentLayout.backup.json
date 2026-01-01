@@ -35,7 +35,8 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-12-29T13:20:02.072Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
@@ -49,9 +50,10 @@
               "RelativeDocumentMoniker": "Clicker\\ui.cpp",
               "ToolTip": "C:\\Users\\User\\source\\repos\\Clicker\\Clicker\\ui.cpp",
               "RelativeToolTip": "Clicker\\ui.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-12-29T13:25:11.681Z"
+              "WhenOpened": "2025-12-29T13:25:11.681Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -61,7 +63,7 @@
               "RelativeDocumentMoniker": "Clicker\\SFML.cpp",
               "ToolTip": "C:\\Users\\User\\source\\repos\\Clicker\\Clicker\\SFML.cpp",
               "RelativeToolTip": "Clicker\\SFML.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-12-29T11:51:33.573Z",
               "EditorCaption": ""
